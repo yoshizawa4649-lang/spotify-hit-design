@@ -9,11 +9,8 @@ execute:
   message: false
 ---
 
-**Narrative word count:** Replace with a number from 750 to 1,000.
+**Narrative word count:** 927
 
-::: {.callout-tip}
-This template suggests one way to tell the story. You may rename, combine, or reorder headings and add, remove, or move code chunks. Use plots, tables, selected model output, and prose in whatever combination best communicates your evidence. Keep every required part easy to find, use no more than four primary figures or tables, and delete this note and all bold prompts before submitting.
-:::
 
 ## The question
 
@@ -84,8 +81,6 @@ The audio features help, but only a little. R-squared rose from 0.043 (genre onl
 The baseline has two limits. It uses straight lines, but @fig-first-look shows curves; for example, popularity rises with loudness only until about −5 dB. It also assumes that the length pattern is the same in every genre.
 
 ## Going beyond the baseline
-
-**Use two STAT 330 method families. Give each part a descriptive heading that states the question or finding, not an assignment label. Explain why you chose each method, how you checked it, and what it adds to the answer.**
 
 ### Shorter songs score higher in most genres, but not in rock
 
@@ -301,6 +296,6 @@ So a hit probably cannot be designed through sound alone. These results are asso
 ## Data and code
 
 - **Data:** [TidyTuesday Spotify Songs (2020-01-21)](https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-01-21). The code reads the CSV directly from this URL, so no data file is stored in the repository.
-- **Repository:** Replace with your repository URL.
+- **Repository:** [github.com/yoshizawa4649-lang/spotify-hit-design](https://github.com/yoshizawa4649-lang/spotify-hit-design)
 - [AI-use record](ai-use.qmd)
 - **Other sources:** Spotify for Developers, [Web API reference: Get Track](https://developer.spotify.com/documentation/web-api/reference/get-track) (definition of popularity); R packages `tidyverse`, `splines`, and `ranger` ([Wright & Ziegler, 2017](https://doi.org/10.18637/jss.v077.i01)).

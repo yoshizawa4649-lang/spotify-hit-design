@@ -4,11 +4,9 @@ description: "A concise record of AI-supported work on this project."
 author: "Towa Yoshizawa"
 ---
 
-This page is a work log, not a second report. Short bullets are welcome. It is separate from the final case study and does not count toward the 750 to 1,000 word range.
-
 ## Starting point
 
-**AI system and date:** Claude (Anthropic), Claude Opus 5.5 in the Claude app; November 5, 6, and 10, 2026.
+**AI system and date:** Claude (Anthropic), Claude Opus 5.5 in the Claude app; November 5, 6, and 10, and December 8, 10 2026.
 
 - **Question:** After controlling for genre, how strongly are a track's audio features associated with its Spotify popularity score, and how much additional explanatory power do they provide beyond genre? (Motivation: can a hit be designed through sound?)
 - **Course-based core model:** additive multiple linear regression of `track_popularity` (0 to 100) on playlist genre (6 levels) plus ten audio features, fit to 28,356 unique tracks from the TidyTuesday Spotify Songs data (January 2020).
@@ -47,3 +45,5 @@ Spotify's ten audio features are only a rough summary of sound. They do not capt
 Translate my research question from Japanese into natural academic English for a STAT 330 regression proposal. Keep my meaning, but flag any wording that makes a causal claim my observational data cannot support, and any claim that doesn't match my data (tracks on Spotify genre playlists from January 2020, not music charts).
 
 Claude drafted the "Starting point" summary and the extension-selection prompt, and provided an example draft of the case-study page, including R code for splines, interactions, and cross-validation. I reviewed it and rewrote the narrative in my own words.
+
+Claude checked my files against the final submission requirements and helped me remove leftover template text.
